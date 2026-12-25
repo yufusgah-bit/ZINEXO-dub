@@ -1,0 +1,6 @@
+{
+  "name": "ZINEXO DUB",
+  "description": "Android-first AI video dubbing studio supporting Persian, English, Arabic, and global languages with automatic transcription, translation, neural voice synthesis, and synchronized MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

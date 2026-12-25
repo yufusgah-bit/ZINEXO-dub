@@ -1,0 +1,11 @@
+{
+  "name": "ZINEXO DUB",
+  "short_name": "ZINEXO DUB",
+  "description": "AI Video Dubbing Studio for Persian, English, Arabic and global languages.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090A0F",
+  "theme_color": "#090A0F",
+  "categories": ["multimedia", "video", "productivity"]
+}
